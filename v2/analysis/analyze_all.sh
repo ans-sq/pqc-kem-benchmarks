@@ -66,4 +66,7 @@ run $PY -I analysis/wan_stats.py $D > $A/wan_protocols.csv
 run $PY -I analysis/equiv_robustness.py $D > $A/equiv_robustness.csv
 # cross-platform replication (data/xplat/{amd,arm}/data, from xplat/provision.sh fetch)
 [ -d $D/xplat ] && run $PY -I analysis/xplat_analysis.py $D > $A/xplat.txt
+[ -d $D/xplat ] && run $PY -I analysis/xplat_analysis.py $D --latex > $A/xplat_table.tex
+# the manuscript's headline numbers, checked against the outputs above
+run $PY -I analysis/claims_check.py $D > $A/claims_check.txt || echo "claims_check: some checks FAILED (see $A/claims_check.txt)"
 echo "analysis written to $A"

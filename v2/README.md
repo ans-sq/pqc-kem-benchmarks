@@ -112,6 +112,17 @@ and sampled-weight shares on the two survivors ([4], [5]), and
 `analysis/cpu_analysis.py` reports the stability of the headline ratios
 across the three CPU repetitions.
 
+Version 2.3.1 adds `analysis/claims_check.py`, run last by
+`analyze_all.sh`, which recomputes 30 headline numbers of the manuscript
+(abstract, novelty table, statistics, framework, appendix) from the
+regenerated outputs and reports any that differ
+(`data/analysis/claims_check.txt`). The driver now also regenerates
+`data/analysis/xplat_table.tex`, which earlier versions shipped but did
+not rebuild. A clean-room rerun of v2.3.0 from Zenodo (13 October 2026,
+fresh environment, numpy 2.5.4, scipy 1.18.1, matplotlib 3.11.2)
+regenerated every rebuilt analysis output and all 23 trace summaries
+byte-identical.
+
 ## Licence
 
 Code MIT; data CC BY 4.0.

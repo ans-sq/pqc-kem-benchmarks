@@ -99,13 +99,13 @@ for i, (fam, vals) in enumerate(series.items()):
                     textcoords="offset points", xytext=(0, 1.5),
                     ha="center", fontsize=5.5, color="#333333")
 ax.set_yscale("log")
-ax.set_ylim(1e3, 6e6)
+ax.set_ylim(1e3, 1.5e8)  # headroom above the tallest bar keeps the legend clear of the labels
 ax.set_xticks(x)
 ax.set_xticklabels(cats)
 ax.set_ylabel("Public key + ciphertext (bytes)")
 ax.grid(True, axis="y", which="both", linewidth=0.3, alpha=0.4)
 ax.legend(loc="upper left", framealpha=0.9, handletextpad=0.2,
-          borderpad=0.3, ncol=1)
+          borderpad=0.3, ncol=2, fontsize=5.5, columnspacing=0.8)
 fig.tight_layout()
 fig.savefig("fig_handshake_cost.pdf")
 plt.close(fig)

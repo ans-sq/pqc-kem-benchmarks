@@ -1,0 +1,32 @@
+ok   HQC -O0 factor on Intel (abstract, Table 14): quoted 4.4-4.6, outputs give 4.4-4.6
+ok   optimized-implementation factor (Section 11.1): quoted 41-95, outputs give 41-95
+ok   total HQC gap, one harness (Section 11.1): quoted 196-369, outputs give 196-369
+ok   McEliece -O1 decapsulation factor on Intel (novelty table): quoted 2.3-4.7, outputs give 2.3-4.7
+ok   optimized HQC-1 online cost vs ML-KEM-512 (novelty table): quoted 7.1, outputs give 7.1
+ok   between-repetition spread of build factors (Section 11.1): quoted 0.8, outputs give 0.8
+ok   between-repetition spread of cross-family ratios (Section 11.1): quoted 7.7, outputs give 7.7
+ok   HQC -O0 factor across Intel, AMD, Arm (abstract): quoted 2.6-4.6, outputs give 2.6-4.6
+ok   McEliece -O1 decapsulation factor on AMD (abstract: 'barely'; Table 16): quoted 1.1-1.2, outputs give 1.1-1.2
+ok   equivalence comparisons and decisions changed by visit resampling (Section 10.6): quoted 116/0, outputs give 116/0
+ok   median lag-1 autocorrelation (Section 10.6): quoted -0.05, outputs give -0.05
+ok   largest ML-KEM 90% bound, single certificate / chains (Section 10.6, conclusion): quoted 0.39/0.57, outputs give 0.39/0.57
+ok   optimized HQC non-equivalent only below this margin (Section 10.6): quoted 1.98, outputs give 1.98
+ok   provider ML-KEM-512 minus native x25519, 10/50 ms RTT (Table 21): quoted +2.35/+2.40, outputs give +2.35/+2.40
+ok   optimized HQC-1 minus ML-KEM-512 on the same provider path (abstract, novelty table): quoted +0.08 to +0.11, outputs give +0.08 to +0.11
+ok   provider-path cost on AMD and Arm servers (novelty table): quoted 1.05-1.24, outputs give 1.05-1.24
+ok   ephemeral McEliece-348864 on loopback, RTTs (novelty table): quoted 6.0-6.1, outputs give 6.0-6.1
+ok   ephemeral McEliece-348864 over the Internet, RTTs (novelty table): quoted 6.7-7.6, outputs give 6.7-7.6
+ok   static key on the survivors, ML-KEM vs McEliece (Table 26): quoted 0.387/0.613, outputs give 0.387/0.613
+ok   static key: McEliece leads in distinct variants (Table 26): quoted 10 of 16, outputs give 10 of 16
+ok   global index: ML-KEM leads in distinct variants (Table 26): quoted 16 of 16, outputs give 16 of 16
+ok   constrained device: ML-KEM leads in distinct variants (Table 26): quoted 16 of 16, outputs give 16 of 16
+ok   global and constrained device: ML-KEM share of sampled weights (Table 26): quoted 84-87, outputs give 84-87
+ok   static key: ML-KEM share of sampled weights (Table 26): quoted 63-70, outputs give 63-70
+ok   static key over all four families (Section 12.3, Table A.1): quoted 0.871/0.716, outputs give 0.871/0.716
+ok   CRITIC weights: ML-KEM first (Appendix A): quoted 36+36 of 72, outputs give 36+36 of 72
+ok   only online cost kept: McEliece first, best/liboqs (Appendix A): quoted 5/4, outputs give 5/4
+ok   four families: ML-KEM share of sampled weights (Appendix A): quoted 97.2-99.4, outputs give 97.2-99.4
+ok   static-key crossover on the survivors, evidence-based (abstract-level claim 25-52%): quoted 25-52, outputs give 25-52
+ok   static-key crossover on the survivors, expert confidence score (Section 12.4): quoted 18-39, outputs give 18-39
+
+30 of 30 checks pass

@@ -1,0 +1,8 @@
+# instructions per decapsulation (callgrind, profile/mceliece_ir.sh, 2026-10-20) and implied instructions per cycle on the i7-1355U at 1.7 GHz (time from Table 13)
+build,set,instructions,decaps_us,ipc
+016,mceliece348864,457185,274.1,0.98
+016,mceliece8192128,1004321,380.4,1.55
+016-O3,mceliece348864,347468,58.6,3.49
+016-O3,mceliece8192128,837035,166.9,2.95
+# mceliece348864: -O1/-O3 instructions 1.32, time 4.68
+# mceliece8192128: -O1/-O3 instructions 1.20, time 2.28

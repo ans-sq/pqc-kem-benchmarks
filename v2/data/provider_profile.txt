@@ -1,0 +1,19 @@
+# TLS 1.3 endpoint profile, callgrind, Intel i7-1355U (instruction counts are clock independent), 2026-10-20
+# scripts: profile/pilot.sh, profile/cg.sh, profile/cg_hqc.sh, profile/prov_profile.py
+per handshake, millions of instructions
+side   group              total  method construction  KEM operations  X25519 pub-from-priv
+srv    X25519MLKEM768      3.29                 0.00            0.27                  0.40
+srv    x25519_mlkem512     7.38                 3.20            0.15                  0.79
+srv    x25519_hqc1         8.14                 3.20            0.79                  0.79
+cli    X25519MLKEM768      4.29                 0.00            0.86                  0.40
+cli    x25519_mlkem512     8.05                 3.22            0.17                  0.79
+cli    x25519_hqc1         9.39                 3.21            1.39                  0.79
+
+# wall-clock pilot on plain loopback, no clock controls (turbo on), 300 handshakes per cell (the second of two passes), median us after the first 20:
+X25519MLKEM768     no provider loaded                        540.3
+X25519MLKEM768     provider loaded, client and server        570.1
+x25519             no provider loaded                        413.2
+x25519             provider loaded, client only              417.2
+x25519             provider loaded, server only              417.5
+x25519             provider loaded, client and server        419.6
+x25519_mlkem512    provider loaded, client and server       1433.6

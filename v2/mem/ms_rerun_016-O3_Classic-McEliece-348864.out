@@ -1,0 +1,1357 @@
+desc: --stacks=yes --massif-out-file=ms_016-O3_Classic-McEliece-348864.out
+cmd: ./mem_kem Classic-McEliece-348864
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=3802775
+mem_heap_B=329775
+mem_heap_extra_B=32809
+mem_stacks_B=43416
+heap_tree=detailed
+n7: 329775 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n3: 40584 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n1: 5424 0x640B520: OBJ_NAME_add (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n0: 5424 in 57 places, all below massif's threshold (1.00%)
+  n0: 984 in 4 places, all below massif's threshold (1.00%)
+ n2: 9472 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 8192 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n2: 8192 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 8192 0x647E32B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 8192 0x62FBB20: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 8192 0x63476FC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+        n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 8192 0x6347BEA: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 8192 0x62FA97A: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 8192 0x62FB75C: ERR_set_mark (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8192 0x626B1F5: CONF_modules_load_file_ex (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8192 0x626B610: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8192 0x634767E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+                n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8192 0x6347E43: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8192 0x62F86E3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8192 0x642F164: RAND_get_rand_method (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 8192 0x642F821: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                     n1: 8192 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n1: 8192 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                       n0: 8192 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+    n0: 0 in 3 places, all below massif's threshold (1.00%)
+   n0: 0 in 2 places, all below massif's threshold (1.00%)
+  n0: 1280 in 3 places, all below massif's threshold (1.00%)
+ n0: 6492 0x10916E: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n1: 5424 0x640B4D8: OBJ_NAME_add (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 5424 in 208 places, all below massif's threshold (1.00%)
+ n1: 5272 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 5272 in 19 places, all below massif's threshold (1.00%)
+ n0: 1411 in 19 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=2
+#-----------
+time=13014769
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=457056
+heap_tree=peak
+n5: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n4: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 45304 in 37 places, all below massif's threshold (1.00%)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+ n2: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n0: 14088 in 7 places, all below massif's threshold (1.00%)
+ n0: 25637 in 35 places, all below massif's threshold (1.00%)
+ n1: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 11264 in 4 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=3
+#-----------
+time=19977134
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=25983677
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=34979034
+mem_heap_B=474661
+mem_heap_extra_B=62547
+mem_stacks_B=42472
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=41495535
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=51543170
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=57954511
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=detailed
+n5: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n4: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 45304 in 37 places, all below massif's threshold (1.00%)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+ n2: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n0: 14088 in 7 places, all below massif's threshold (1.00%)
+ n0: 25637 in 35 places, all below massif's threshold (1.00%)
+ n1: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 11264 in 4 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=9
+#-----------
+time=67088327
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=detailed
+n5: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n4: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 45304 in 37 places, all below massif's threshold (1.00%)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+ n2: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n0: 14088 in 7 places, all below massif's threshold (1.00%)
+ n0: 25637 in 35 places, all below massif's threshold (1.00%)
+ n1: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 11264 in 4 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=10
+#-----------
+time=73217452
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=79093183
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441464
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=88303420
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=441704
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=116236310
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=42448
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=127598822
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=136103769
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=detailed
+n7: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n6: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n0: 25896 in 35 places, all below massif's threshold (1.00%)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+  n2: 9720 0x634263D: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 9288 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 9288 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 9288 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 9288 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 9288 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 9288 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 9288 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 9288 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 9288 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8928 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8928 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8928 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8928 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 8928 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8928 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8928 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8928 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 8928 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 8928 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 360 in 1 place, below massif's threshold (1.00%)
+   n0: 432 in 7 places, all below massif's threshold (1.00%)
+  n2: 9688 0x6355703: CRYPTO_THREAD_lock_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 6944 0x631D510: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 6944 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 6944 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 6944 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 6944 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 6944 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 6944 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 6944 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 6944 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 6944 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 6944 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 6944 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 6944 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 6944 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 6944 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 6944 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 6944 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 6944 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n1: 6944 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n0: 6944 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+   n0: 2744 in 26 places, all below massif's threshold (1.00%)
+ n3: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n1: 8328 0x63449B0: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n0: 8328 in 2 places, all below massif's threshold (1.00%)
+  n0: 5760 in 6 places, all below massif's threshold (1.00%)
+ n0: 12022 in 33 places, all below massif's threshold (1.00%)
+ n2: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 8192 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n2: 8192 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 8192 0x647E32B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 8192 0x62FBB20: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 8192 0x63476FC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+        n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 8192 0x6347BEA: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 8192 0x62FA97A: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 8192 0x62FB75C: ERR_set_mark (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8192 0x626B1F5: CONF_modules_load_file_ex (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8192 0x626B610: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8192 0x634767E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+                n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8192 0x6347E43: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8192 0x62F86E3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8192 0x642F164: RAND_get_rand_method (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 8192 0x642F821: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                     n1: 8192 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n1: 8192 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                       n0: 8192 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+    n0: 0 in 3 places, all below massif's threshold (1.00%)
+   n0: 0 in 2 places, all below massif's threshold (1.00%)
+  n0: 3072 in 3 places, all below massif's threshold (1.00%)
+ n1: 7123 0x634A123: CRYPTO_strndup (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 7123 in 4 places, all below massif's threshold (1.00%)
+ n0: 6492 0x10916E: main (in /home/anss/random/bench/v2/mem/mem_kem)
+#-----------
+snapshot=16
+#-----------
+time=144608716
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=17
+#-----------
+time=153113663
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=161618610
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=19
+#-----------
+time=170123557
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=20
+#-----------
+time=178628504
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=21
+#-----------
+time=187133451
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=22
+#-----------
+time=195638398
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=23
+#-----------
+time=206945766
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=24
+#-----------
+time=215533694
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=220338931
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=227532035
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=234725139
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=243103102
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=250293935
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=30
+#-----------
+time=259972460
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84392
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=266037851
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=274791303
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=280608557
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84392
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=286534549
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84392
+heap_tree=empty
+#-----------
+snapshot=35
+#-----------
+time=292345436
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=298375266
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=307308445
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=detailed
+n7: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n6: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n0: 25896 in 35 places, all below massif's threshold (1.00%)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+  n2: 9720 0x634263D: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 9288 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 9288 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 9288 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 9288 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 9288 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 9288 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 9288 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 9288 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 9288 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8928 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8928 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8928 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8928 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 8928 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8928 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8928 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8928 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 8928 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 8928 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 360 in 1 place, below massif's threshold (1.00%)
+   n0: 432 in 7 places, all below massif's threshold (1.00%)
+  n2: 9688 0x6355703: CRYPTO_THREAD_lock_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 6944 0x631D510: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 6944 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 6944 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 6944 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 6944 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 6944 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 6944 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 6944 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 6944 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 6944 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 6944 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 6944 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 6944 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 6944 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 6944 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 6944 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 6944 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 6944 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n1: 6944 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n0: 6944 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+   n0: 2744 in 26 places, all below massif's threshold (1.00%)
+ n3: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n1: 8328 0x63449B0: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n0: 8328 in 2 places, all below massif's threshold (1.00%)
+  n0: 5760 in 6 places, all below massif's threshold (1.00%)
+ n0: 12022 in 33 places, all below massif's threshold (1.00%)
+ n2: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 8192 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n2: 8192 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 8192 0x647E32B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 8192 0x62FBB20: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 8192 0x63476FC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+        n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 8192 0x6347BEA: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 8192 0x62FA97A: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 8192 0x62FB75C: ERR_set_mark (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8192 0x626B1F5: CONF_modules_load_file_ex (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8192 0x626B610: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8192 0x634767E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+                n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8192 0x6347E43: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8192 0x62F86E3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8192 0x642F164: RAND_get_rand_method (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 8192 0x642F821: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                     n1: 8192 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n1: 8192 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                       n0: 8192 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+    n0: 0 in 3 places, all below massif's threshold (1.00%)
+   n0: 0 in 2 places, all below massif's threshold (1.00%)
+  n0: 3072 in 3 places, all below massif's threshold (1.00%)
+ n1: 7123 0x634A123: CRYPTO_strndup (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 7123 in 4 places, all below massif's threshold (1.00%)
+ n0: 6492 0x10916E: main (in /home/anss/random/bench/v2/mem/mem_kem)
+#-----------
+snapshot=38
+#-----------
+time=316065240
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=39
+#-----------
+time=321856191
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=85112
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=331353464
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=338503890
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=detailed
+n7: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n6: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n0: 25896 in 35 places, all below massif's threshold (1.00%)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+  n2: 9720 0x634263D: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 9288 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 9288 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 9288 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 9288 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 9288 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 9288 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 9288 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 9288 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 9288 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8928 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8928 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8928 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8928 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 8928 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8928 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8928 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8928 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 8928 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 8928 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 360 in 1 place, below massif's threshold (1.00%)
+   n0: 432 in 7 places, all below massif's threshold (1.00%)
+  n2: 9688 0x6355703: CRYPTO_THREAD_lock_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 6944 0x631D510: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 6944 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 6944 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 6944 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 6944 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 6944 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 6944 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 6944 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 6944 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 6944 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 6944 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 6944 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 6944 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 6944 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 6944 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 6944 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 6944 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 6944 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n1: 6944 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n0: 6944 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+   n0: 2744 in 26 places, all below massif's threshold (1.00%)
+ n3: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n1: 8328 0x63449B0: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n0: 8328 in 2 places, all below massif's threshold (1.00%)
+  n0: 5760 in 6 places, all below massif's threshold (1.00%)
+ n0: 12022 in 33 places, all below massif's threshold (1.00%)
+ n2: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 8192 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n2: 8192 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 8192 0x647E32B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 8192 0x62FBB20: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 8192 0x63476FC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+        n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 8192 0x6347BEA: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 8192 0x62FA97A: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 8192 0x62FB75C: ERR_set_mark (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8192 0x626B1F5: CONF_modules_load_file_ex (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8192 0x626B610: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8192 0x634767E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+                n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8192 0x6347E43: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8192 0x62F86E3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8192 0x642F164: RAND_get_rand_method (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 8192 0x642F821: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                     n1: 8192 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n1: 8192 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                       n0: 8192 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+    n0: 0 in 3 places, all below massif's threshold (1.00%)
+   n0: 0 in 2 places, all below massif's threshold (1.00%)
+  n0: 3072 in 3 places, all below massif's threshold (1.00%)
+ n1: 7123 0x634A123: CRYPTO_strndup (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 7123 in 4 places, all below massif's threshold (1.00%)
+ n0: 6492 0x10916E: main (in /home/anss/random/bench/v2/mem/mem_kem)
+#-----------
+snapshot=42
+#-----------
+time=345696994
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=352890098
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=360083202
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=369638486
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=375691550
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=381606447
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=387409630
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=396135156
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=399990642
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=404054619
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=detailed
+n7: 474405 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 261120 0x109162: main (in /home/anss/random/bench/v2/mem/mem_kem)
+ n6: 128120 0x6348844: CRYPTO_zalloc (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n1: 34176 0x6355642: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 34176 0x642B4AD: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 34176 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 34176 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 34176 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 34176 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 34176 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 34176 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 34176 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 34176 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 32768 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 32768 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 32768 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 32768 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 32768 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 32768 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 32768 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 32768 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 32768 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 32768 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 1408 in 1 place, below massif's threshold (1.00%)
+  n1: 31744 0x631D503: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 31744 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 31744 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 31744 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 31744 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 31744 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 31744 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 31744 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 31744 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 31744 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 31744 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 31744 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 31744 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 31744 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 31744 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 31744 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 31744 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 31744 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 31744 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 31744 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+  n0: 25896 in 35 places, all below massif's threshold (1.00%)
+  n2: 16896 0x634265B: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 16512 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 16512 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 16512 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 16512 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 16512 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 16512 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 16512 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 16512 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 16512 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 15872 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 15872 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 15872 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 15872 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 15872 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 15872 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 15872 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 15872 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 15872 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 15872 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 640 in 1 place, below massif's threshold (1.00%)
+   n0: 384 in 7 places, all below massif's threshold (1.00%)
+  n2: 9720 0x634263D: OPENSSL_LH_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 9288 0x642B492: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 9288 0x631F09E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 9288 0x634454D: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 9288 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 9288 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 9288 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 9288 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 9288 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n2: 9288 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8928 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8928 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8928 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8928 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 8928 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8928 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8928 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8928 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                    n1: 8928 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n0: 8928 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+            n0: 360 in 1 place, below massif's threshold (1.00%)
+   n0: 432 in 7 places, all below massif's threshold (1.00%)
+  n2: 9688 0x6355703: CRYPTO_THREAD_lock_new (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 6944 0x631D510: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 6944 0x631E976: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 6944 0x631EF4B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 6944 0x6344528: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 6944 0x634423F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+        n1: 6944 0x63540F6: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 6944 0x63443B7: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 6944 0x6344758: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 6944 0x631F6DC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 6944 0x631FAE3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 6944 0x631D591: EVP_CIPHER_fetch (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 6944 0x64F7333: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 6944 0x64F77DA: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                n1: 6944 0x6324F5C: EVP_RAND_instantiate (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 6944 0x642EA1F: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 6944 0x642F3EB: RAND_get0_primary (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 6944 0x642F84E: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 6944 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                     n1: 6944 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n0: 6944 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+   n0: 2744 in 26 places, all below massif's threshold (1.00%)
+ n3: 48264 0x63429A5: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 34176 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n1: 32208 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n0: 32208 in 33 places, all below massif's threshold (1.00%)
+   n0: 1968 in 2 places, all below massif's threshold (1.00%)
+  n1: 8328 0x63449B0: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n0: 8328 in 2 places, all below massif's threshold (1.00%)
+  n0: 5760 in 6 places, all below massif's threshold (1.00%)
+ n0: 12022 in 33 places, all below massif's threshold (1.00%)
+ n2: 11264 0x634294F: OPENSSL_LH_insert (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n2: 8192 0x62FA062: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+   n2: 8192 0x62FA320: ERR_load_strings_const (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+    n1: 8192 0x647E32B: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+     n1: 8192 0x62FBB20: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+      n1: 8192 0x63476FC: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+       n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+        n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+         n1: 8192 0x6347BEA: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+          n1: 8192 0x62FA97A: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+           n1: 8192 0x62FB75C: ERR_set_mark (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+            n1: 8192 0x626B1F5: CONF_modules_load_file_ex (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+             n1: 8192 0x626B610: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+              n1: 8192 0x634767E: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+               n1: 8192 0x5FB3FB2: __pthread_once_slow (pthread_once.c:116)
+                n1: 8192 0x635580C: CRYPTO_THREAD_run_once (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                 n1: 8192 0x6347E43: OPENSSL_init_crypto (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                  n1: 8192 0x62F86E3: ??? (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                   n1: 8192 0x642F164: RAND_get_rand_method (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                    n1: 8192 0x642F821: RAND_status (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+                     n1: 8192 0x5D3950F: OQS_randombytes_openssl (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                      n1: 8192 0x49B4BA9: PQCLEAN_MCELIECE348864_AVX2_crypto_kem_keypair (in /home/anss/random/bench/v2/install-016-O3/lib/liboqs.so.0.16.0)
+                       n0: 8192 0x1091CC: main (in /home/anss/random/bench/v2/mem/mem_kem)
+    n0: 0 in 3 places, all below massif's threshold (1.00%)
+   n0: 0 in 2 places, all below massif's threshold (1.00%)
+  n0: 3072 in 3 places, all below massif's threshold (1.00%)
+ n1: 7123 0x634A123: CRYPTO_strndup (in /usr/lib/x86_64-linux-gnu/libcrypto.so.3)
+  n0: 7123 in 4 places, all below massif's threshold (1.00%)
+ n0: 6492 0x10916E: main (in /home/anss/random/bench/v2/mem/mem_kem)
+#-----------
+snapshot=52
+#-----------
+time=408067024
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=53
+#-----------
+time=412102400
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=415971063
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=419796722
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84648
+heap_tree=empty
+#-----------
+snapshot=56
+#-----------
+time=423646340
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=57
+#-----------
+time=427649041
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=83880
+heap_tree=empty
+#-----------
+snapshot=58
+#-----------
+time=431501270
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84136
+heap_tree=empty
+#-----------
+snapshot=59
+#-----------
+time=435304863
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84392
+heap_tree=empty
+#-----------
+snapshot=60
+#-----------
+time=439107640
+mem_heap_B=474405
+mem_heap_extra_B=62539
+mem_stacks_B=84096
+heap_tree=empty

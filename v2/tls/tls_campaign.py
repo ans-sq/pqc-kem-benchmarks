@@ -35,7 +35,7 @@ CERTS = f"{V2}/tls/certs35"
 SERVER_CPU, CLIENT_CPU = "2", "0"
 PORT = 44330
 
-# pre-registered analysis margin for the equivalence test (see tls_stats.py)
+# pre-specified (not publicly registered) margin for the equivalence test (see tls_stats.py)
 EQUIV_MARGIN_MS = 1.0
 
 SINGLE = ("single", f"{CERTS}/single.pem", f"{CERTS}/single.key", None,

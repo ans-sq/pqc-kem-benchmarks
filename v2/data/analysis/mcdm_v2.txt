@@ -211,9 +211,12 @@
       [indicator encodings] max        {'ML-KEM': 0.6348, 'McEliece': 0.3652}
       [indicator encodings] minmax     {'ML-KEM': 0.6532, 'McEliece': 0.3468}
       [indicator encodings] log-vector {'ML-KEM': 0.784, 'McEliece': 0.216}
-    Assumption diversity, ephemeral TLS           feasible=['HQC']  survivors=[['HQC']]  leader counts over 24 encoding x normalization variants: {'HQC': 24}
-    Assumption diversity, static key              feasible=['HQC', 'McEliece']  survivors=[['HQC', 'McEliece'], ['McEliece']]  leader counts over 24 encoding x normalization variants: {'McEliece': 24}
+    Non-lattice requirement, ephemeral TLS        feasible=['HQC']  survivors=[['HQC']]  leader counts over 24 encoding x normalization variants: {'HQC': 24}
+    Non-lattice requirement, static key           feasible=['HQC', 'McEliece']  survivors=[['HQC', 'McEliece'], ['McEliece']]  leader counts over 24 encoding x normalization variants: {'McEliece': 24}
     Zero decryption failures, ephemeral TLS       feasible=['NTRU']  survivors=[['NTRU']]  leader counts over 24 encoding x normalization variants: {'NTRU': 24}
+    BSI new development, ciphertext budget below 768 B feasible=[]  survivors=[[]]  leader counts over 24 encoding x normalization variants: {None: 24}
+    BSI new development, static key, no binding budget feasible=['ML-KEM', 'NTRU', 'HQC']  survivors=[['ML-KEM']]  leader counts over 24 encoding x normalization variants: {'ML-KEM': 24}
+    BSI new development, non-lattice static key   feasible=['HQC']  survivors=[['HQC']]  leader counts over 24 encoding x normalization variants: {'HQC': 24}
 
 ######## CPU inputs: liboqs 0.16.0 as released
   keygen us [1.52000e+01 1.18600e+02 2.52290e+03 7.00192e+04]   online(enc+dec) us [   37.3    41.1 12776.5   298.4]
@@ -412,6 +415,9 @@
       [indicator encodings] max        {'ML-KEM': 0.6518, 'McEliece': 0.3482}
       [indicator encodings] minmax     {'ML-KEM': 0.6532, 'McEliece': 0.3468}
       [indicator encodings] log-vector {'ML-KEM': 0.7899, 'McEliece': 0.2101}
-    Assumption diversity, ephemeral TLS           feasible=['HQC']  survivors=[['HQC']]  leader counts over 24 encoding x normalization variants: {'HQC': 24}
-    Assumption diversity, static key              feasible=['HQC', 'McEliece']  survivors=[['HQC', 'McEliece'], ['McEliece']]  leader counts over 24 encoding x normalization variants: {'McEliece': 24}
+    Non-lattice requirement, ephemeral TLS        feasible=['HQC']  survivors=[['HQC']]  leader counts over 24 encoding x normalization variants: {'HQC': 24}
+    Non-lattice requirement, static key           feasible=['HQC', 'McEliece']  survivors=[['HQC', 'McEliece'], ['McEliece']]  leader counts over 24 encoding x normalization variants: {'McEliece': 24}
     Zero decryption failures, ephemeral TLS       feasible=['NTRU']  survivors=[['NTRU']]  leader counts over 24 encoding x normalization variants: {'NTRU': 24}
+    BSI new development, ciphertext budget below 768 B feasible=[]  survivors=[[]]  leader counts over 24 encoding x normalization variants: {None: 24}
+    BSI new development, static key, no binding budget feasible=['ML-KEM', 'NTRU', 'HQC']  survivors=[['ML-KEM']]  leader counts over 24 encoding x normalization variants: {'ML-KEM': 24}
+    BSI new development, non-lattice static key   feasible=['HQC']  survivors=[['HQC']]  leader counts over 24 encoding x normalization variants: {'HQC': 24}

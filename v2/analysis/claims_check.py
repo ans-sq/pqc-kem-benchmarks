@@ -14,6 +14,8 @@ import os
 import re
 import sys
 
+import numpy as np
+
 A = None
 RESULTS = []
 
@@ -151,6 +153,65 @@ def main(d):
                 ce += [float(x) for x in re.findall(r"(?<![a-z])(?:vector|max|log-vector):([\d.]+)", line)]
     check("static-key crossover on the survivors, expert confidence score (Section 12.4)", "18-39",
           f"{100 * min(ce):.0f}-{100 * max(ce):.0f}")
+
+    # ---- added in the fourth review round (2026-10-20) ----
+    D = d
+    prof = open(os.path.join(D, "provider_profile.txt")).read()
+    pr = {(m.group(1), m.group(2)): [float(m.group(i)) for i in range(3, 7)] for m in re.finditer(
+        r"^(srv|cli)\s+(\S+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)$", prof, re.M)}
+    mc = [pr[(e, g)][1] for e in ("srv", "cli") for g in ("x25519_mlkem512", "x25519_hqc1")]
+    check("provider method construction per endpoint, millions of instructions (Section 11.5)", "3.20-3.22",
+          f"{min(mc):.2f}-{max(mc):.2f}")
+    extra = [pr[(e, "x25519_mlkem512")][0] - pr[(e, "X25519MLKEM768")][0] for e in ("srv", "cli")]
+    check("extra instructions per endpoint, provider ML-KEM-512 vs native hybrid (Section 11.5)", "3.8-4.1",
+          f"{min(extra):.1f}-{max(extra):.1f}")
+    kem = [pr[(e, "x25519_mlkem512")][2] for e in ("srv", "cli")]
+    check("liboqs ML-KEM-512 operations per endpoint (Section 11.5)", "0.15-0.17", f"{min(kem):.2f}-{max(kem):.2f}")
+    rc = {r["group"]: float(r["median_ms"]) / float(r["rtt_ms"]) for r in rows("quic_retryctl_stats.csv")
+          if r["cond"] == "retryctl_rtt50_retry"}  # from the unrounded median
+    check("Retry control: ML-KEM-512, x25519, ML-KEM-768, hybrid RTTs (Section 11.6)", "2.07/2.07/3.10/3.11",
+          "/".join(f"{rc[g]:.2f}" for g in ("MLKEM512", "x25519", "MLKEM768", "X25519MLKEM768")))
+    ir = [l.split(",") for l in open(os.path.join(D, "mceliece_decaps_ir.txt")) if l[0].isdigit()]
+    irr = {(b_, s_): (int(n), float(i)) for b_, s_, n, _, i in ir}
+    ratio = [irr[("016", s_)][0] / irr[("016-O3", s_)][0] for s_ in ("mceliece348864", "mceliece8192128")]
+    check("McEliece decapsulation instructions, -O1 / -O3 (Section 11.1)", "1.2-1.3", rng(ratio))
+    ipc1 = [irr[("016", s_)][1] for s_ in ("mceliece348864", "mceliece8192128")]
+    ipc3 = [irr[("016-O3", s_)][1] for s_ in ("mceliece348864", "mceliece8192128")]
+    check("McEliece decapsulation instructions per cycle, -O1 and -O3 (Section 11.1)", "1.0-1.6 / 3.0-3.5",
+          f"{rng(ipc1)} / {rng(ipc3)}")
+    mem = {r["build"]: r for r in csv.DictReader(l for l in open(os.path.join(D, "mem_016_rerun.csv"))
+                                                if not l.startswith("#")) if "McEliece" in r["scheme"]}
+    check("mceliece348864 -O3 peak memory total/stack, kB (Table 15)", "994/457",
+          f"{int(mem['016-O3']['peak_total_B']) / 1000:.0f}/{int(mem['016-O3']['peak_stack_B']) / 1000:.0f}")
+    ex = text("revision_extras.txt")
+    ci = re.findall(r"95% CI \[([-+][\d.]+), ([-+][\d.]+)\]", ex)
+    check("QUIC loss: mean-difference 95% intervals, hybrid and HQC-1 (Section 11.6)", "-27..+10 / -24..+13",
+          " / ".join(f"{float(a_):.0f}..{float(b_):+.0f}" for a_, b_ in ci))
+    w = re.findall(r"width (\d+)\) p95=(\d+)", ex)
+    check("inter-network connect-time IQR widths and p95, ms (Section 11.7)", "39/74/50 and 207/502/384",
+          "/".join(x[0] for x in w) + " and " + "/".join(x[1] for x in w))
+    kg = [float(x) for x in re.findall(r"Classic-McEliece-(?:348864|8192128): ([\d.]+)", ex)]
+    check("McEliece key generation, largest per-run p95 at categories 1 and 5 (Section 11.1)", "113 ms / 0.80 s",
+          f"{max(kg[0], kg[2]):.0f} ms / {max(kg[1], kg[3]) / 1000:.2f} s")
+    bsi = re.search(r"BSI new development, ciphertext budget below 768 B\s*feasible=(\[[^\]]*\])", proc_b)
+    check("ciphertext budget under BSI advice: feasible families (Table 25)", "[]", bsi.group(1))
+    lib_sec = block(ms.split("######## ")[2], "[4] survivors only", "[5] survivors only")
+    lib_cross = [float(x) for x in re.findall(r"math=indicators\s+vector:([\d.]+)", lib_sec)][0]
+    w0 = np.array([0, 0.346, 0, 0.154, 0.192, 0.308]); w0[1] *= 0.75; share = w0[1] / w0.sum()
+    check("static key, liboqs: ciphertext share after -25% vs crossover (Section 12.3)", "28.4/27.9",
+          f"{100 * share:.1f}/{100 * lib_cross:.1f}")
+    ct = open(os.path.join(D, "ct_summary.txt")).read()
+
+    def sites(build, scheme):
+        m = re.search(rf"^{re.escape(build)}\s+{re.escape(scheme)}\s+errors=\s*\d+ distinct_sites=\s*\d+\n((?:      .*\n)*)", ct, re.M)
+        return {tuple(l.split()) for l in m.group(1).splitlines()}
+    sub = all(sites("016-O3", f"Classic-McEliece-{k}") <= sites("016", f"Classic-McEliece-{k}")
+              for k in ("348864", "460896", "8192128"))
+    new = {x for k in ("128", "192", "256") for x in sites("015-O3", f"HQC-{k}") - sites("015", f"HQC-{k}")}
+    avx = {x[1] for k in ("1", "3", "5") for x in sites("016-hqcavx2", f"HQC-{k}")}
+    check("constant-time screen: McEliece -O3 sites within -O1's; HQC -O3 new sites; AVX2 HQC sites (Section 11.1)",
+          "True; single_bit_mask; vect_generate_random_support1",
+          f"{sub}; {';'.join(sorted({x[1] for x in new}))}; {';'.join(sorted(avx))}")
 
     print(f"\n{sum(RESULTS)} of {len(RESULTS)} checks pass")
     return 0 if all(RESULTS) else 1

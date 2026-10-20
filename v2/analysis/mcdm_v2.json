@@ -1974,7 +1974,7 @@
      "ML-KEM": 24
     }
    },
-   "Assumption diversity, ephemeral TLS": {
+   "Non-lattice requirement, ephemeral TLS": {
     "feasible": [
      "HQC"
     ],
@@ -2029,7 +2029,7 @@
      "HQC": 24
     }
    },
-   "Assumption diversity, static key": {
+   "Non-lattice requirement, static key": {
     "feasible": [
      "HQC",
      "McEliece"
@@ -2173,6 +2173,159 @@
     "scores": {},
     "leader_counts": {
      "NTRU": 24
+    }
+   },
+   "BSI new development, ciphertext budget below 768 B": {
+    "feasible": [],
+    "survivors": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric)": [],
+     "impl=expert (v1 rubric) | math=indicators": [],
+     "impl=indicators, strict | math=expert (v1 rubric)": [],
+     "impl=indicators, strict | math=indicators": [],
+     "impl=indicators, family | math=expert (v1 rubric)": [],
+     "impl=indicators, family | math=indicators": []
+    },
+    "leaders": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | vector": null,
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | max": null,
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | minmax": null,
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | log-vector": null,
+     "impl=expert (v1 rubric) | math=indicators | vector": null,
+     "impl=expert (v1 rubric) | math=indicators | max": null,
+     "impl=expert (v1 rubric) | math=indicators | minmax": null,
+     "impl=expert (v1 rubric) | math=indicators | log-vector": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | vector": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | max": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | minmax": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | log-vector": null,
+     "impl=indicators, strict | math=indicators | vector": null,
+     "impl=indicators, strict | math=indicators | max": null,
+     "impl=indicators, strict | math=indicators | minmax": null,
+     "impl=indicators, strict | math=indicators | log-vector": null,
+     "impl=indicators, family | math=expert (v1 rubric) | vector": null,
+     "impl=indicators, family | math=expert (v1 rubric) | max": null,
+     "impl=indicators, family | math=expert (v1 rubric) | minmax": null,
+     "impl=indicators, family | math=expert (v1 rubric) | log-vector": null,
+     "impl=indicators, family | math=indicators | vector": null,
+     "impl=indicators, family | math=indicators | max": null,
+     "impl=indicators, family | math=indicators | minmax": null,
+     "impl=indicators, family | math=indicators | log-vector": null
+    },
+    "scores": {},
+    "leader_counts": {
+     "null": 24
+    }
+   },
+   "BSI new development, static key, no binding budget": {
+    "feasible": [
+     "ML-KEM",
+     "NTRU",
+     "HQC"
+    ],
+    "survivors": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric)": [
+      "ML-KEM"
+     ],
+     "impl=expert (v1 rubric) | math=indicators": [
+      "ML-KEM"
+     ],
+     "impl=indicators, strict | math=expert (v1 rubric)": [
+      "ML-KEM"
+     ],
+     "impl=indicators, strict | math=indicators": [
+      "ML-KEM"
+     ],
+     "impl=indicators, family | math=expert (v1 rubric)": [
+      "ML-KEM"
+     ],
+     "impl=indicators, family | math=indicators": [
+      "ML-KEM"
+     ]
+    },
+    "leaders": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | vector": "ML-KEM",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | max": "ML-KEM",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | minmax": "ML-KEM",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | log-vector": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | vector": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | max": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | minmax": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | log-vector": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | vector": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | max": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | minmax": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | log-vector": "ML-KEM",
+     "impl=indicators, strict | math=indicators | vector": "ML-KEM",
+     "impl=indicators, strict | math=indicators | max": "ML-KEM",
+     "impl=indicators, strict | math=indicators | minmax": "ML-KEM",
+     "impl=indicators, strict | math=indicators | log-vector": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | vector": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | max": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | minmax": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | log-vector": "ML-KEM",
+     "impl=indicators, family | math=indicators | vector": "ML-KEM",
+     "impl=indicators, family | math=indicators | max": "ML-KEM",
+     "impl=indicators, family | math=indicators | minmax": "ML-KEM",
+     "impl=indicators, family | math=indicators | log-vector": "ML-KEM"
+    },
+    "scores": {},
+    "leader_counts": {
+     "ML-KEM": 24
+    }
+   },
+   "BSI new development, non-lattice static key": {
+    "feasible": [
+     "HQC"
+    ],
+    "survivors": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric)": [
+      "HQC"
+     ],
+     "impl=expert (v1 rubric) | math=indicators": [
+      "HQC"
+     ],
+     "impl=indicators, strict | math=expert (v1 rubric)": [
+      "HQC"
+     ],
+     "impl=indicators, strict | math=indicators": [
+      "HQC"
+     ],
+     "impl=indicators, family | math=expert (v1 rubric)": [
+      "HQC"
+     ],
+     "impl=indicators, family | math=indicators": [
+      "HQC"
+     ]
+    },
+    "leaders": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | vector": "HQC",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | max": "HQC",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | minmax": "HQC",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | log-vector": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | vector": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | max": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | minmax": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | log-vector": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | vector": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | max": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | minmax": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | log-vector": "HQC",
+     "impl=indicators, strict | math=indicators | vector": "HQC",
+     "impl=indicators, strict | math=indicators | max": "HQC",
+     "impl=indicators, strict | math=indicators | minmax": "HQC",
+     "impl=indicators, strict | math=indicators | log-vector": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | vector": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | max": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | minmax": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | log-vector": "HQC",
+     "impl=indicators, family | math=indicators | vector": "HQC",
+     "impl=indicators, family | math=indicators | max": "HQC",
+     "impl=indicators, family | math=indicators | minmax": "HQC",
+     "impl=indicators, family | math=indicators | log-vector": "HQC"
+    },
+    "scores": {},
+    "leader_counts": {
+     "HQC": 24
     }
    }
   }
@@ -4062,7 +4215,7 @@
      "ML-KEM": 24
     }
    },
-   "Assumption diversity, ephemeral TLS": {
+   "Non-lattice requirement, ephemeral TLS": {
     "feasible": [
      "HQC"
     ],
@@ -4117,7 +4270,7 @@
      "HQC": 24
     }
    },
-   "Assumption diversity, static key": {
+   "Non-lattice requirement, static key": {
     "feasible": [
      "HQC",
      "McEliece"
@@ -4261,6 +4414,159 @@
     "scores": {},
     "leader_counts": {
      "NTRU": 24
+    }
+   },
+   "BSI new development, ciphertext budget below 768 B": {
+    "feasible": [],
+    "survivors": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric)": [],
+     "impl=expert (v1 rubric) | math=indicators": [],
+     "impl=indicators, strict | math=expert (v1 rubric)": [],
+     "impl=indicators, strict | math=indicators": [],
+     "impl=indicators, family | math=expert (v1 rubric)": [],
+     "impl=indicators, family | math=indicators": []
+    },
+    "leaders": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | vector": null,
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | max": null,
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | minmax": null,
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | log-vector": null,
+     "impl=expert (v1 rubric) | math=indicators | vector": null,
+     "impl=expert (v1 rubric) | math=indicators | max": null,
+     "impl=expert (v1 rubric) | math=indicators | minmax": null,
+     "impl=expert (v1 rubric) | math=indicators | log-vector": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | vector": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | max": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | minmax": null,
+     "impl=indicators, strict | math=expert (v1 rubric) | log-vector": null,
+     "impl=indicators, strict | math=indicators | vector": null,
+     "impl=indicators, strict | math=indicators | max": null,
+     "impl=indicators, strict | math=indicators | minmax": null,
+     "impl=indicators, strict | math=indicators | log-vector": null,
+     "impl=indicators, family | math=expert (v1 rubric) | vector": null,
+     "impl=indicators, family | math=expert (v1 rubric) | max": null,
+     "impl=indicators, family | math=expert (v1 rubric) | minmax": null,
+     "impl=indicators, family | math=expert (v1 rubric) | log-vector": null,
+     "impl=indicators, family | math=indicators | vector": null,
+     "impl=indicators, family | math=indicators | max": null,
+     "impl=indicators, family | math=indicators | minmax": null,
+     "impl=indicators, family | math=indicators | log-vector": null
+    },
+    "scores": {},
+    "leader_counts": {
+     "null": 24
+    }
+   },
+   "BSI new development, static key, no binding budget": {
+    "feasible": [
+     "ML-KEM",
+     "NTRU",
+     "HQC"
+    ],
+    "survivors": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric)": [
+      "ML-KEM"
+     ],
+     "impl=expert (v1 rubric) | math=indicators": [
+      "ML-KEM"
+     ],
+     "impl=indicators, strict | math=expert (v1 rubric)": [
+      "ML-KEM"
+     ],
+     "impl=indicators, strict | math=indicators": [
+      "ML-KEM"
+     ],
+     "impl=indicators, family | math=expert (v1 rubric)": [
+      "ML-KEM"
+     ],
+     "impl=indicators, family | math=indicators": [
+      "ML-KEM"
+     ]
+    },
+    "leaders": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | vector": "ML-KEM",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | max": "ML-KEM",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | minmax": "ML-KEM",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | log-vector": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | vector": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | max": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | minmax": "ML-KEM",
+     "impl=expert (v1 rubric) | math=indicators | log-vector": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | vector": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | max": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | minmax": "ML-KEM",
+     "impl=indicators, strict | math=expert (v1 rubric) | log-vector": "ML-KEM",
+     "impl=indicators, strict | math=indicators | vector": "ML-KEM",
+     "impl=indicators, strict | math=indicators | max": "ML-KEM",
+     "impl=indicators, strict | math=indicators | minmax": "ML-KEM",
+     "impl=indicators, strict | math=indicators | log-vector": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | vector": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | max": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | minmax": "ML-KEM",
+     "impl=indicators, family | math=expert (v1 rubric) | log-vector": "ML-KEM",
+     "impl=indicators, family | math=indicators | vector": "ML-KEM",
+     "impl=indicators, family | math=indicators | max": "ML-KEM",
+     "impl=indicators, family | math=indicators | minmax": "ML-KEM",
+     "impl=indicators, family | math=indicators | log-vector": "ML-KEM"
+    },
+    "scores": {},
+    "leader_counts": {
+     "ML-KEM": 24
+    }
+   },
+   "BSI new development, non-lattice static key": {
+    "feasible": [
+     "HQC"
+    ],
+    "survivors": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric)": [
+      "HQC"
+     ],
+     "impl=expert (v1 rubric) | math=indicators": [
+      "HQC"
+     ],
+     "impl=indicators, strict | math=expert (v1 rubric)": [
+      "HQC"
+     ],
+     "impl=indicators, strict | math=indicators": [
+      "HQC"
+     ],
+     "impl=indicators, family | math=expert (v1 rubric)": [
+      "HQC"
+     ],
+     "impl=indicators, family | math=indicators": [
+      "HQC"
+     ]
+    },
+    "leaders": {
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | vector": "HQC",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | max": "HQC",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | minmax": "HQC",
+     "impl=expert (v1 rubric) | math=expert (v1 rubric) | log-vector": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | vector": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | max": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | minmax": "HQC",
+     "impl=expert (v1 rubric) | math=indicators | log-vector": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | vector": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | max": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | minmax": "HQC",
+     "impl=indicators, strict | math=expert (v1 rubric) | log-vector": "HQC",
+     "impl=indicators, strict | math=indicators | vector": "HQC",
+     "impl=indicators, strict | math=indicators | max": "HQC",
+     "impl=indicators, strict | math=indicators | minmax": "HQC",
+     "impl=indicators, strict | math=indicators | log-vector": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | vector": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | max": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | minmax": "HQC",
+     "impl=indicators, family | math=expert (v1 rubric) | log-vector": "HQC",
+     "impl=indicators, family | math=indicators | vector": "HQC",
+     "impl=indicators, family | math=indicators | max": "HQC",
+     "impl=indicators, family | math=indicators | minmax": "HQC",
+     "impl=indicators, family | math=indicators | log-vector": "HQC"
+    },
+    "scores": {},
+    "leader_counts": {
+     "HQC": 24
     }
    }
   }

@@ -39,7 +39,7 @@ done
 for f in tls_main tls_resume tls_chain tls_provider; do
   [ -s $D/$f.csv ] && run $PY -I analysis/net_stats.py tls $D/$f.csv > $A/$f.csv
 done
-for f in quic_main quic_chain; do
+for f in quic_main quic_chain quic_retryctl; do
   [ -s $D/$f.csv ] && run $PY -I analysis/net_stats.py quic $D/$f.csv x25519 $P > $A/${f}_stats.csv
 done
 for c in latency loss congestion; do  # trials joined to their traces in execution order
@@ -67,6 +67,8 @@ run $PY -I analysis/equiv_robustness.py $D > $A/equiv_robustness.csv
 # cross-platform replication (data/xplat/{amd,arm}/data, from xplat/provision.sh fetch)
 [ -d $D/xplat ] && run $PY -I analysis/xplat_analysis.py $D > $A/xplat.txt
 [ -d $D/xplat ] && run $PY -I analysis/xplat_analysis.py $D --latex > $A/xplat_table.tex
+# supplementary statistics (loss means, inter-network spread, McEliece key generation)
+run $PY -I analysis/revision_extras.py $D > $A/revision_extras.txt
 # the manuscript's headline numbers, checked against the outputs above
 run $PY -I analysis/claims_check.py $D > $A/claims_check.txt || echo "claims_check: some checks FAILED (see $A/claims_check.txt)"
 echo "analysis written to $A"

@@ -1,6 +1,6 @@
 """Shared statistics for the revision analyses.
 
-Pre-registered choices (fixed before the revision campaigns were run,
+Pre-specified choices (fixed, not publicly registered, before the revision campaigns were run,
 2026-10-12): medians with 95% percentile-bootstrap CIs (20,000 resamples,
 seed 20260615); between-cell differences of medians with 90% and 95%
 bootstrap CIs (independent resampling of each sample); equivalence of a

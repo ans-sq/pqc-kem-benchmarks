@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 gcc-11 -O2 mem_kem.c -I ../install-016/include -L ../install-016/lib -loqs -lcrypto -o mem_kem
 echo "build,scheme,peak_heap_B,peak_stack_B,peak_total_B"
-for spec in "016 ML-KEM-512" "016 NTRU-HPS-2048-677" "016 HQC-1" "016-hqcavx2 HQC-1" "016 Classic-McEliece-348864"; do
+for spec in "016 ML-KEM-512" "016 NTRU-HPS-2048-677" "016 HQC-1" "016-hqcavx2 HQC-1" "016 Classic-McEliece-348864" "016-O3 Classic-McEliece-348864"; do
   set -- $spec
   out=ms_${1}_$2.out
   LD_LIBRARY_PATH=../install-$1/lib taskset -c 10 valgrind --tool=massif --stacks=yes \

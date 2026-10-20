@@ -1,0 +1,8 @@
+# rerun 2026-10-20 with the same harness (mem/run_mem.sh), adding the -O3 McEliece build; raw massif output in mem/ms_rerun_*.out; the five earlier rows of mem_016.csv (from mem/ms_*.out) reproduce to within 16 B
+build,scheme,peak_heap_B,peak_stack_B,peak_total_B
+016,ML-KEM-512,273304,12544,285848
+016,NTRU-HPS-2048-677,272368,51072,323440
+016,HQC-1,278272,66008,344280
+016-hqcavx2,HQC-1,278328,23008,301280
+016,Classic-McEliece-348864,536944,457008,993952
+016-O3,Classic-McEliece-348864,537208,457056,994000

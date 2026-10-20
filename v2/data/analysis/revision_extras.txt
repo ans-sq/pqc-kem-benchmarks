@@ -1,0 +1,15 @@
+== QUIC, 50 ms RTT and 1% loss: mean handshake time and difference from x25519
+x25519 n=300 mean=73.9 ms
+hybrid: n=300 mean=67.0 ms diff=-6.9 ms 95% CI [-26.9, +10.2]
+optimized HQC-1: n=300 mean=70.0 ms diff=-3.9 ms 95% CI [-23.7, +12.9]
+
+== Inter-network paths: per-trial TCP connection time (ms), TLS runs
+frankfurt: n=240 median=140.7 IQR=135.6-174.7 (width 39) p95=207
+iowa: n=240 median=271.7 IQR=232.6-306.7 (width 74) p95=502
+mumbai: n=240 median=283.0 IQR=276.3-326.7 (width 50) p95=384
+
+== Classic McEliece key generation: largest per-run 95th percentile (ms)
+-O1 Classic-McEliece-348864: 107.9
+-O1 Classic-McEliece-8192128: 804.0
+-O3 Classic-McEliece-348864: 112.7
+-O3 Classic-McEliece-8192128: 595.0

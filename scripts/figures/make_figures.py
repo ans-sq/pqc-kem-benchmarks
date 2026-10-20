@@ -58,19 +58,21 @@ for fam, rows in DATA.items():
                s=28, label=fam, zorder=3)
 # annotate one representative point per family
 ann = [("ML-KEM-512", 800, 768, (4, -10)),
-       ("ntruhps2048677", 930, 930, (-8, 7)),
        ("HQC-1", 2241, 4433, (5, -3)),
        ("mceliece348864", 261120, 96, (-66, 7))]
 for label, x, y, off in ann:
     ax.annotate(label, (x, y), textcoords="offset points", xytext=off,
                 fontsize=6, color="#333333")
+# the NTRU point sits inside the lattice cluster: label it from above
+ax.annotate("ntruhps2048677", (930, 930), xytext=(640, 2400), fontsize=6,
+            color="#333333", arrowprops=dict(arrowstyle="-", lw=0.4, color="#777777"))
 ax.set_xscale("log")
 ax.set_yscale("log")
 ax.set_xlabel("Public-key size (bytes)")
 ax.set_ylabel("Ciphertext size (bytes)")
 ax.grid(True, which="both", linewidth=0.3, alpha=0.4)
 ax.legend(loc="upper right", framealpha=0.9, handletextpad=0.2,
-          borderpad=0.3)
+          borderpad=0.3, fontsize=6, markerscale=0.8)
 fig.tight_layout()
 fig.savefig("fig_pk_vs_ct.pdf")
 plt.close(fig)
@@ -98,14 +100,17 @@ for i, (fam, vals) in enumerate(series.items()):
         ax.annotate(txt, (b.get_x() + b.get_width() / 2, v),
                     textcoords="offset points", xytext=(0, 1.5),
                     ha="center", fontsize=5.5, color="#333333")
+# NTRU's round-3 submission has no category-5 set: mark the empty slot
+ax.annotate("none", (x[2] - 0.5 * width, 1.1e3), ha="center", va="bottom",
+            fontsize=5.5, color="#555555", rotation=90)
 ax.set_yscale("log")
-ax.set_ylim(1e3, 1.5e8)  # headroom above the tallest bar keeps the legend clear of the labels
+ax.set_ylim(1e3, 4e6)
 ax.set_xticks(x)
 ax.set_xticklabels(cats)
 ax.set_ylabel("Public key + ciphertext (bytes)")
 ax.grid(True, axis="y", which="both", linewidth=0.3, alpha=0.4)
-ax.legend(loc="upper left", framealpha=0.9, handletextpad=0.2,
-          borderpad=0.3, ncol=2, fontsize=5.5, columnspacing=0.8)
+ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), frameon=False,
+          handletextpad=0.3, ncol=2, fontsize=5.5, columnspacing=0.8)
 fig.tight_layout()
 fig.savefig("fig_handshake_cost.pdf")
 plt.close(fig)

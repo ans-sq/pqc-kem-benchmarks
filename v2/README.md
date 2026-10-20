@@ -33,6 +33,16 @@ xplat/          cross-platform replication on temporary cloud VMs (AMD EPYC
                 Zen 4, Google Axion Arm): provision.sh, vm_build.sh,
                 vm_campaign.sh; results in data/xplat/{amd,arm}/
 mem/            peak heap + stack per exchange (valgrind massif)
+ct/             constant-time screening of the faster builds against the
+                released ones: build_ct.sh (instrumented copies of the
+                measured builds), run_ct.sh and run_ct_supp.sh (liboqs's
+                valgrind test without and with its suppressions),
+                ct_summary.py; results in data/ct_summary.txt, data/ct/
+profile/        callgrind instruction counts: pilot.sh, cg.sh, cg_hqc.sh,
+                prov_profile.py (TLS endpoints, native versus provider
+                hybrids), mceliece_ir.sh (McEliece decapsulation at -O1 and
+                -O3); results in data/provider_profile.txt,
+                data/mceliece_decaps_ir.txt, data/profile/
 netns.py        namespace link set-up (MTU 1500, offloads off, netem)
 pcap_flights.py per-connection packet-trace summaries (TCP and QUIC)
 analysis/       statistics (pre-specified margin), framework (mcdm_v2.py,
@@ -122,6 +132,26 @@ not rebuild. A clean-room rerun of v2.3.0 from Zenodo (13 October 2026,
 fresh environment, numpy 2.5.4, scipy 1.18.1, matplotlib 3.11.2)
 regenerated every rebuilt analysis output and all 23 trace summaries
 byte-identical.
+
+Version 2.4.0 adds four checks, run on 20 October 2026 on the same laptop
+without the clock controls; they report instruction counts, flagged code
+locations, bytes, and round-trip counts, which the clock does not change.
+(1) A profile of both TLS endpoints (`profile/`) attributes most of the
+oqs-provider path's cost to OpenSSL reconstructing the provider's methods
+in every handshake (`ossl_method_construct`, 3.2 million instructions per
+endpoint). (2) The constant-time screening (`ct/`) runs liboqs's valgrind
+test on the faster builds and the released builds they modify. (3)
+Classic McEliece decapsulation instruction counts at `-O1` and `-O3`. (4)
+A QUIC Retry size control (`quic_campaign.py retryctl`,
+`data/quic_retryctl.csv`, `data/pcap/quic_retryctl_*`) adds ML-KEM-512,
+whose ClientHello fits one datagram. The memory harness now covers the
+`-O3` McEliece build (`data/mem_016_rerun.csv`; the five earlier rows
+reproduce to within 16 bytes). `analysis/mcdm_v2.py` adds the
+policy-admissibility scenarios (BSI's advice against Classic McEliece in
+new developments) and calls the assumption-diversity scenarios non-lattice
+requirements; `analysis/revision_extras.py` prints the QUIC loss mean
+differences, the inter-network connection-time spread, and McEliece
+key-generation percentiles; and `claims_check.py` now checks 43 numbers.
 
 ## Licence
 

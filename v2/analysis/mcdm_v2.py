@@ -78,6 +78,8 @@ NORMS = ("vector", "max", "minmax", "log-vector")
 KEYSHARE = PK <= 65535            # TLS 1.3 KeyShareEntry length field
 TIGHT_CT = CT <= 767              # ciphertext-only budget 96 <= B < 768 (McEliece fits every such B)
 ZERO_DFR = np.array([False, True, False, True])  # perfectly correct: NTRU, Classic McEliece
+# policy admissibility: BSI advises against Classic McEliece in new developments (1 Oct 2026)
+BSI_NEW = np.array([True, True, True, False])
 ALL = np.ones(4, bool)
 PROCEDURE = [  # (scenario, priority points or None for entropy weights, feasibility mask)
     ("Global (no constraint)", None, ALL),
@@ -85,9 +87,13 @@ PROCEDURE = [  # (scenario, priority points or None for entropy weights, feasibi
     ("Static key, no binding budget", SCEN["Static-key"], ALL),
     ("Static key, ciphertext budget below 768 B", SCEN["Static-key"], TIGHT_CT),
     ("Constrained device", SCEN["Constrained device"], ALL),
-    ("Assumption diversity, ephemeral TLS", SCEN["Ephemeral TLS"], ~LATTICE & KEYSHARE),
-    ("Assumption diversity, static key", SCEN["Static-key"], ~LATTICE),
+    ("Non-lattice requirement, ephemeral TLS", SCEN["Ephemeral TLS"], ~LATTICE & KEYSHARE),
+    ("Non-lattice requirement, static key", SCEN["Static-key"], ~LATTICE),
     ("Zero decryption failures, ephemeral TLS", SCEN["Ephemeral TLS"], ZERO_DFR & KEYSHARE),
+    # the same scenarios for a new development following BSI's advice
+    ("BSI new development, ciphertext budget below 768 B", SCEN["Static-key"], TIGHT_CT & BSI_NEW),
+    ("BSI new development, static key, no binding budget", SCEN["Static-key"], BSI_NEW),
+    ("BSI new development, non-lattice static key", SCEN["Static-key"], ~LATTICE & BSI_NEW),
 ]
 
 

@@ -3,6 +3,7 @@
 
     unshare -r -n python3 -I quic_campaign.py main  > ../data/quic_main.csv
     unshare -r -n python3 -I quic_campaign.py chain > ../data/quic_chain.csv
+    unshare -r -n python3 -I quic_campaign.py retryctl > ../data/quic_retryctl.csv
 
 OpenSSL 3.5 QUIC (server: quic_srv.c, client: quic_hs.c). x25519 and the
 ML-KEM groups use OpenSSL 3.5's native implementations; HQC groups load
@@ -100,6 +101,13 @@ def main():
         cells = [(i, g, chain(a)) for i, g in groups
                  for a in ("ecdsa", "rsa2048", "mldsa44", "mldsa65", "mldsa87")]
         campaign([dict(tag="chain_rtt50", rtt=50)], cells, 5, 20, sys.stdout, 20261014)
+    elif which == "retryctl":
+        # Retry size control (added 2026-10-20, run without the clock controls):
+        # ML-KEM-512's ClientHello fits one Initial datagram, so the diagnosed
+        # client defect predicts no extra round trip for it after a Retry
+        cells = [("016", g, SINGLE) for g in ("x25519", "MLKEM512", "MLKEM768", "X25519MLKEM768")]
+        campaign([dict(tag="retryctl_rtt50", rtt=50),
+                  dict(tag="retryctl_rtt50_retry", rtt=50, retry=True)], cells, 5, 20, sys.stdout, 20261020)
     elif which == "smoke":
         cells = [("016", "X25519MLKEM768", SINGLE), ("016-hqcavx2", "hqc1", SINGLE),
                  ("016", "x25519", chain("mldsa65"))]

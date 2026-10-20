@@ -1,0 +1,134 @@
+# liboqs constant-time test (valgrind memcheck, randomness marked secret via OQS_TEST_CT_CLASSIFY), gcc-11 Release builds identical to the measured ones plus -g and OQS_ENABLE_TEST_CONSTANT_TIME, 2026-10-20
+# scripts: ct/build_ct.sh, ct/run_ct.sh (no suppressions), ct/run_ct_supp.sh (liboqs's shipped suppressions), ct/ct_summary.py
+# A site is a (memcheck error kind, innermost function, inlined frames included) pair; the test follows executed paths on random inputs only.
+
+015-O3       HQC-128                    errors=  13 distinct_sites=  1
+      UninitCondition        single_bit_mask
+015-O3       HQC-192                    errors=  13 distinct_sites=  1
+      UninitCondition        single_bit_mask
+015-O3       HQC-256                    errors=  13 distinct_sites=  1
+      UninitCondition        single_bit_mask
+015          HQC-128                    errors=   0 distinct_sites=  0
+015          HQC-192                    errors=   0 distinct_sites=  0
+015          HQC-256                    errors=   0 distinct_sites=  0
+016-O3       Classic-McEliece-348864    errors=  19 distinct_sites=  9
+      UninitCondition        PQCLEAN_MCELIECE348864_AVX2_controlbitsfrompermutation
+      UninitCondition        PQCLEAN_MCELIECE348864_AVX2_genpoly_gen
+      UninitCondition        PQCLEAN_MCELIECE348864_AVX2_pk_gen
+      UninitCondition        composeinv
+      UninitCondition        gen_e
+      UninitValue            PQCLEAN_MCELIECE348864_AVX2_pk_gen
+      UninitValue            composeinv
+      UninitValue            extract_01_masks
+      UninitValue            extract_mask256
+016-O3       Classic-McEliece-460896    errors=  19 distinct_sites=  9
+      UninitCondition        PQCLEAN_MCELIECE460896_AVX2_controlbitsfrompermutation
+      UninitCondition        PQCLEAN_MCELIECE460896_AVX2_genpoly_gen
+      UninitCondition        PQCLEAN_MCELIECE460896_AVX2_pk_gen
+      UninitCondition        composeinv
+      UninitCondition        gen_e
+      UninitValue            PQCLEAN_MCELIECE460896_AVX2_pk_gen
+      UninitValue            composeinv
+      UninitValue            extract_01_masks
+      UninitValue            extract_mask256
+016-O3       Classic-McEliece-8192128   errors=  18 distinct_sites=  9
+      UninitCondition        PQCLEAN_MCELIECE8192128_AVX2_controlbitsfrompermutation
+      UninitCondition        PQCLEAN_MCELIECE8192128_AVX2_genpoly_gen
+      UninitCondition        PQCLEAN_MCELIECE8192128_AVX2_pk_gen
+      UninitCondition        composeinv
+      UninitCondition        gen_e
+      UninitValue            PQCLEAN_MCELIECE8192128_AVX2_pk_gen
+      UninitValue            composeinv
+      UninitValue            extract_01_masks
+      UninitValue            extract_mask256
+016-hqcavx2  HQC-1                      errors=  48 distinct_sites=  1
+      UninitCondition        vect_generate_random_support1
+016-hqcavx2  HQC-3                      errors=  48 distinct_sites=  1
+      UninitCondition        vect_generate_random_support1
+016-hqcavx2  HQC-5                      errors=  48 distinct_sites=  1
+      UninitCondition        vect_generate_random_support1
+016          Classic-McEliece-348864    errors=  42 distinct_sites= 13
+      UninitCondition        PQCLEAN_MCELIECE348864_AVX2_controlbitsfrompermutation
+      UninitCondition        PQCLEAN_MCELIECE348864_AVX2_genpoly_gen
+      UninitCondition        PQCLEAN_MCELIECE348864_AVX2_pk_gen
+      UninitCondition        composeinv
+      UninitCondition        gen_e
+      UninitCondition        store_i
+      UninitCondition        to_bitslicing_2x
+      UninitValue            PQCLEAN_MCELIECE348864_AVX2_pk_gen
+      UninitValue            composeinv
+      UninitValue            extract_01_masks
+      UninitValue            extract_mask256
+      UninitValue            store_i
+      UninitValue            to_bitslicing_2x
+016          Classic-McEliece-460896    errors=  46 distinct_sites= 15
+      UninitCondition        PQCLEAN_MCELIECE460896_AVX2_controlbitsfrompermutation
+      UninitCondition        PQCLEAN_MCELIECE460896_AVX2_genpoly_gen
+      UninitCondition        PQCLEAN_MCELIECE460896_AVX2_pk_gen
+      UninitCondition        composeinv
+      UninitCondition        gen_e
+      UninitCondition        to_bitslicing_2x
+      UninitCondition        vec256_cswap
+      UninitValue            PQCLEAN_MCELIECE460896_AVX2_pk_gen
+      UninitValue            composeinv
+      UninitValue            extract_01_masks
+      UninitValue            extract_mask256
+      UninitValue            store8
+      UninitValue            store_i
+      UninitValue            to_bitslicing_2x
+      UninitValue            vec256_cswap
+016          Classic-McEliece-8192128   errors=  39 distinct_sites= 11
+      UninitCondition        PQCLEAN_MCELIECE8192128_AVX2_controlbitsfrompermutation
+      UninitCondition        PQCLEAN_MCELIECE8192128_AVX2_genpoly_gen
+      UninitCondition        PQCLEAN_MCELIECE8192128_AVX2_pk_gen
+      UninitCondition        composeinv
+      UninitCondition        gen_e
+      UninitCondition        to_bitslicing_2x
+      UninitValue            PQCLEAN_MCELIECE8192128_AVX2_pk_gen
+      UninitValue            composeinv
+      UninitValue            extract_01_masks
+      UninitValue            extract_mask256
+      UninitValue            to_bitslicing_2x
+016          HQC-1                      errors=   6 distinct_sites=  1
+      UninitCondition        PQCHQC_HQC1_C_vect_generate_random_support1
+016          HQC-3                      errors=   6 distinct_sites=  1
+      UninitCondition        PQCHQC_HQC3_C_vect_generate_random_support1
+016          HQC-5                      errors=   6 distinct_sites=  1
+      UninitCondition        PQCHQC_HQC5_C_vect_generate_random_support1
+
+# with liboqs's shipped suppression files (counts of unsuppressed reports; -O3 inlining changes the call stacks the files match on):
+015_HQC-128 ERROR SUMMARY: 0 errors
+015_HQC-192 ERROR SUMMARY: 0 errors
+015_HQC-256 ERROR SUMMARY: 0 errors
+015-O3_HQC-128 ERROR SUMMARY: 68544 errors
+015-O3_HQC-192 ERROR SUMMARY: 104064 errors
+015-O3_HQC-256 ERROR SUMMARY: 136128 errors
+016_Classic-McEliece-348864 ERROR SUMMARY: 0 errors
+016_Classic-McEliece-460896 ERROR SUMMARY: 6999411 errors
+016_Classic-McEliece-8192128 ERROR SUMMARY: 0 errors
+016_HQC-1 ERROR SUMMARY: 0 errors
+016_HQC-3 ERROR SUMMARY: 0 errors
+016_HQC-5 ERROR SUMMARY: 0 errors
+016-hqcavx2_HQC-1 ERROR SUMMARY: 8844 errors
+016-hqcavx2_HQC-3 ERROR SUMMARY: 20204 errors
+016-hqcavx2_HQC-5 ERROR SUMMARY: 34584 errors
+016-O3_Classic-McEliece-348864 ERROR SUMMARY: 48 errors
+016-O3_Classic-McEliece-460896 ERROR SUMMARY: 10000000 errors
+016-O3_Classic-McEliece-8192128 ERROR SUMMARY: 104 errors
+
+# Note on the only site the -O3 HQC rebuild adds (015-O3, single_bit_mask, vector.c:33).
+# GCC 11.5 at -O3 strength-reduces the loop counter i of the 64-iteration loop
+# into tmp = pos - i, so the loop's exit test compares secret-derived values:
+#     82d: cmp %rdx,%rdi ; 830: jne 810     (rdx = pos - i, rdi = pos - 64)
+# The outcome equals (i != 64) for every pos, so the trip count (64) and the
+# branch sequence do not depend on the secret: a report of the test, not a
+# secret-dependent branch. The -O0 build has no report at this site.
+# Note on Classic McEliece: every site in both builds lies in key generation
+# (pk_gen, genpoly_gen, controlbitsfrompermutation, composeinv and helpers) or
+# in encapsulation's error-vector sampler gen_e; none in decapsulation. The
+# -O3 build's sites are a subset of the released -O1 build's; liboqs documents
+# these functions in tests/constant_time/kem/issues ("may not be constant time").
+# Note on HQC: the official AVX2 code shows one site, the fixed-weight sampler
+# vect_generate_random_support1, the function liboqs documents for its own
+# reference HQC ("not validated against branching on secret"); its shipped
+# suppressions name the reference code's symbols, hence the unsuppressed count.

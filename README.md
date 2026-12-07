@@ -61,7 +61,7 @@ figures/       The four PDFs exactly as included in the paper
 | OS / toolchain | Linux 6.17, gcc 11.4.0 |
 | liboqs | 0.15.0, commit `f986aea`, Release build, HQC re-enabled at build time |
 | TLS stack | OpenSSL 3.0.2 + oqs-provider commit `8b87173` |
-| QUIC stack | OpenSSL 3.5 built from source (`scripts/quic/build_openssl35.sh`) |
+| QUIC stack | OpenSSL 3.5 built from source at the measured commit `23b0396` (`scripts/quic/build_openssl35.sh`) |
 | Official HQC | pqc-hqc reference repository commit `161cd4f`, `HQC_ARCH=x86_64` (AVX2) |
 | ARM device | Google Pixel 7 Pro (Tensor G2, AArch64), liboqs 0.15.0 in Termux |
 

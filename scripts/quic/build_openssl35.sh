@@ -9,9 +9,20 @@ PREFIX="$ROOT/openssl-install"
 mkdir -p "$ROOT"
 cd "$ROOT"
 
-echo "[1/4] cloning openssl 3.5 ..."
+# The measurements used the openssl-3.5 branch at this commit (12 June 2026).
+# The branch tip is not equivalent: OpenSSL 3.5.10 (1 December 2026) fixes the
+# QUIC client's handling of a multi-datagram ClientHello after a Retry
+# (issues #33077 and #33079), so a later build does not show the extra round
+# trips that the paper's Retry measurements record. Set OPENSSL_COMMIT to
+# build another revision.
+OPENSSL_COMMIT="${OPENSSL_COMMIT:-23b03960e099e26226546018bcedd02028988cc1}"
+
+echo "[1/4] fetching openssl at $OPENSSL_COMMIT ..."
 rm -rf openssl-src
-git clone --depth 1 --branch openssl-3.5 https://github.com/openssl/openssl openssl-src
+git init -q openssl-src
+git -C openssl-src remote add origin https://github.com/openssl/openssl
+git -C openssl-src fetch -q --depth 1 origin "$OPENSSL_COMMIT"
+git -C openssl-src checkout -q FETCH_HEAD
 
 echo "[2/4] configuring (prefix=$PREFIX) ..."
 cd openssl-src

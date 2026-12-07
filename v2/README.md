@@ -63,7 +63,7 @@ stage_artifact.sh               how this directory was assembled
 | OS / compiler | Linux 7.1.5, gcc 11.5.0 for all C code |
 | liboqs | 0.16.0 (`5a1a854`) primary; 0.15.0 (`f986aea`) for the decomposition |
 | Official HQC | gitlab.com/pqc-hqc/hqc `161cd4f` (2025 spec), ref and AVX2 |
-| TLS / QUIC | OpenSSL 3.5 branch build (`23b0396`); oqs-provider 0.12.0 (`7e9d095`) |
+| TLS / QUIC | OpenSSL 3.5 branch at commit `23b0396` (12 June 2026, before the Retry fix of 3.5.10); oqs-provider 0.12.0 (`7e9d095`) |
 | Cloud paths | 3 x e2-small (Frankfurt, Iowa, Mumbai), Ubuntu 24.04 |
 
 ## Reproducing
@@ -152,6 +152,24 @@ new developments) and calls the assumption-diversity scenarios non-lattice
 requirements; `analysis/revision_extras.py` prints the QUIC loss mean
 differences, the inter-network connection-time spread, and McEliece
 key-generation percentiles; and `claims_check.py` now checks 43 numbers.
+
+Version 2.4.1 (7 December 2026) changes no data and no analysis. It pins
+the OpenSSL build (`../scripts/quic/build_openssl35.sh`) to the measured
+commit `23b0396` of the `openssl-3.5` branch, which earlier versions
+cloned at the branch tip. The pin matters because upstream has moved since
+the measurements: OpenSSL 3.5.10, 4.0.4, and 4.1.1 (1 December 2026) fix
+the QUIC client's resend after a Retry (issues #33077 and #33079), so a
+build of the current branch no longer shows the extra round trips recorded
+in the Retry runs (rows with `retry=1` in `data/quic_main.csv` and
+`data/quic_retryctl.csv`, and the `*_retry` packet traces in
+`data/pcap/`). Two other
+upstream changes postdate the measured versions and are not covered by
+this artifact: version 5.1 of the HQC specification (November 2026;
+liboqs 0.17.0-rc1 adopts it), which does not interoperate with the August
+2025 version measured here, and a change on OpenSSL's development branch
+that skips provider method construction when no provider has been loaded
+since the last one (pull request #32965), which bears on the
+provider-path cost profiled in `profile/`.
 
 ## Licence
 
